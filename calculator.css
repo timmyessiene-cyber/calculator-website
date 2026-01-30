@@ -1,0 +1,11 @@
+.digits {
+  display: grid;
+  grid-template-columns: 100px 100px 100px 100px;
+  place-items: center;
+  row-gap: 10px;
+}
+
+button {
+  font-family: inter;
+  cursor: pointer;
+}
